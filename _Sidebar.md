@@ -6,3 +6,4 @@
     * [[Таблица equipment_object — тестируемый элемент (модель EquipmentObject)]]
     * [[Таблица panel_config — панель элемента (модель Panels)]]
     * [[Таблица app_user — пользователь системы (модель AppUser)]]
+    * [[Таблица agent_token — токен агента (модель AgentToken)]]
