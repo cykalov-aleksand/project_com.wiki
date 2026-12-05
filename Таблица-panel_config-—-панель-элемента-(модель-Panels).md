@@ -3,7 +3,7 @@
 
 Поле | Тип | Назначение коммутации
 -- | -- | --
-id | BIGINT | ID панели
+id | BIGINT, первичный ключ | ID панели
  object_id | BIGINT, FK → equipment_object.id | Ссылка на тестируемый объект
 name_element | VARCHAR | Имя панели
 outputs_json | JSONB | Строка с параметрами панели в формате JSON
