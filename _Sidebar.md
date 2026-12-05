@@ -7,3 +7,4 @@
     * [[Таблица panel_config — панель элемента (модель Panels)]]
     * [[Таблица app_user — пользователь системы (модель AppUser)]]
     * [[Таблица agent_token — токен агента (модель AgentToken)]]
+    * [[Таблица flyway_schema_history — служебная таблица миграций]]
